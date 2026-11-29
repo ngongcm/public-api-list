@@ -76,6 +76,7 @@ API | Description | Auth | HTTPS | Free
 | [FXMacroData](https://fxmacrodata.com) | Forex macroeconomic data, central bank releases, rates, inflation, and GDP | `apiKey` | ✅ | Freemium |
 | [Finnhub](https://finnhub.io/) | Real-time financial data | `apiKey` | ✅ | Freemium |
 | [0xArchive](https://docs.0xarchive.io/) | Market data for Hyperliquid and Lighter | `apiKey` | ✅ | Freemium |
+| [Trifecta Oscillator](https://github.com/trifectasignals/oscillator-feed) | Daily close-based market-breadth oscillator reading as free JSON, history back to 1999 | None | ✅ | Free |
 | [Yahoo Finance](https://finance.yahoo.com/) | Global financial market data | None | ✅ | Free |
 | [FinancialData.Net](https://financialdata.net/) | Stock data, financial statements, ratios, and insider trades | `apiKey` | ✅ | Freemium |
 
