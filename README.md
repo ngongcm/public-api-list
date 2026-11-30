@@ -64,6 +64,7 @@ API | Description | Auth | HTTPS | Free
 | [SportsData.io](https://sportsdata.io/) | Major sports stats and odds | `apiKey` | ✅ | Paid |
 | [World Cup 2026 Tour](https://ay-worldcup2026.zeabur.app/developers) | World Cup 2026 fixtures, local-time conversion, and calendar links | No | ✅ | Free |
 | [Live Tennis API](https://livetennisapi.com/) | Tennis live scores, rankings, and fixtures — free keyed tier | `apiKey` | ✅ | Freemium |
+| [Tennis Scores API (Public Records)](https://apify.com/publicrecords/tennis-scores-api) | ATP and WTA match scores, results and rankings | `apiKey` | ✅ | Freemium |
 
 ---
 
@@ -89,6 +90,7 @@ API | Description | Auth | HTTPS | Free
 | [Odds API](https://odds-api.net/docs) | Live and historical bookmaker odds with REST and streaming APIs | `apiKey` | ✅ | Freemium |
 | [Betfair API](https://docs.developer.betfair.com/) | Betting exchange data & automation | `apiKey` | ✅ | Paid |
 | [OddsRelay](https://oddsrelay.io/docs) | Pre-match odds from UK and Irish bookmakers, with exchange lay prices | `apiKey` | ✅ | Paid |
+| [Sports Odds API (BetRivers, Unibet & 22 more books)](https://apify.com/publicrecords/sports-odds-api) | Live odds from 24 Kambi-powered sportsbooks with the best price per outcome | `apiKey` | ✅ | Freemium |
 
 ---
 
