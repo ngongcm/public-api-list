@@ -193,6 +193,7 @@ API | Description | Auth | HTTPS | Free
 | [ReqRes](https://reqres.in/) | Mock API for testing frontend apps | None | ✅ | Free |
 | [looot](https://looot.ai) | One key and prepaid balance for 2,500+ data endpoints: work emails, phones, company and people enrichment, SERP, web pages | `apiKey` | ✅ | Paid |
 | [AgentSEO](https://www.agentseo.dev/docs/api-reference) | SEO/AEO API for Google SERP analysis, keyword research, rank tracking, and AI Overview monitoring | `apiKey` | ✅ | Paid with 100 one-time live credits |
+| [HumanShot GEO Probe](https://humanshot.dev/openapi.json) | Regional ChatGPT web search answers and citations via `POST /v1/chat` for KR, JP, or US | No API key; x402 | ✅ | Paid (0.06 USDC per request on Solana mainnet) |
 | [TempMailGrab](https://tempmailgrab.com/api-docs) | Disposable inboxes with OTP extraction for QA tests | `apiKey` | ✅ | Freemium |
 
 ---
