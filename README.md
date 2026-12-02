@@ -78,6 +78,7 @@ API | Description | Auth | HTTPS | Free
 | [0xArchive](https://docs.0xarchive.io/) | Market data for Hyperliquid and Lighter | `apiKey` | ✅ | Freemium |
 | [Yahoo Finance](https://finance.yahoo.com/) | Global financial market data | None | ✅ | Free |
 | [FinancialData.Net](https://financialdata.net/) | Stock data, financial statements, ratios, and insider trades | `apiKey` | ✅ | Freemium |
+| [Sirenic](https://api.sirenic.eu/en) | French and European company registers: filed accounts, KYB, sanctions, VAT and IBAN checks | `apiKey` | ✅ | Freemium |
 
 ---
 
