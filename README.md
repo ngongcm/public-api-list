@@ -119,7 +119,9 @@ API | Description | Auth | HTTPS | Free
 
 API | Description | Auth | HTTPS | Free
 |:---|:---|:---|:---|:---|
+| [Instagram Reels Downloader](https://apiwren.com/instagram-reels-api) | MP4 link with audio, thumbnail, caption, author and music for a public Instagram reel, video post or carousel | `apiKey` | ✅ | Free plan, 1,000 requests/month |
 | [Instagram Social](https://rapidapi.com/sparior/api/instagram-social) | Public Instagram profiles, posts, and social data | `apiKey` | ✅ | Check plans |
+| [Threads API](https://rapidapi.com/apiwren-apiwren-default/api/threads-api-profiles-posts-replies-search) | Public Threads profiles, user posts and replies, post details and media links, search, and country feeds | `apiKey` | ✅ | Free plan, 300 requests/month |
 | [TikTok Social](https://rapidapi.com/sparior/api/tiktok-social) | TikTok profiles, videos, comments, hashtags, and search | `apiKey` | ✅ | Check plans |
 | [Twitter Social](https://rapidapi.com/sparior/api/twitter-social) | Twitter/X profiles, posts, replies, trends, and search | `apiKey` | ✅ | Check plans |
 | [YouTube Data](https://rapidapi.com/sparior/api/youtube590) | YouTube video and channel data | `apiKey` | ✅ | Check plans |
