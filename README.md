@@ -157,6 +157,7 @@ API | Description | Auth | HTTPS | Free
 
 API | Description | Auth | HTTPS | Free
 |:---|:---|:---|:---|:---|
+| [G Maps Crawl Search API](https://gmapscrawl.com/google-maps-scraper-api) | Search public Google Maps business listings by keyword and location | `apiKey` | ✅ | 20 requests/month |
 | [ScrapeFlow](https://rapidapi.com/sparior/api/scrapeflow) | Web scraping with HTML, text, Markdown, JavaScript rendering, and CSS extraction | `apiKey` | ✅ | Check plans |
 
 ---
