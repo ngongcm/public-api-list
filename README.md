@@ -78,6 +78,7 @@ API | Description | Auth | HTTPS | Free
 | [0xArchive](https://docs.0xarchive.io/) | Market data for Hyperliquid and Lighter | `apiKey` | ✅ | Freemium |
 | [Yahoo Finance](https://finance.yahoo.com/) | Global financial market data | None | ✅ | Free |
 | [FinancialData.Net](https://financialdata.net/) | Stock data, financial statements, ratios, and insider trades | `apiKey` | ✅ | Freemium |
+| [Delta Agent Services](https://api.deltaoperations.ca/docs) | Base transaction verification, USDC payment matching and batch reconciliation | `x402` | Yes | Paid (0.005 USDC/request; 0.05 USDC/batch) |
 
 ---
 
