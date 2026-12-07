@@ -96,6 +96,7 @@ API | Description | Auth | HTTPS | Free
 
 API | Description | Auth | HTTPS | Free
 |:---|:---|:---|:---|:---|
+| [AssetFeed](https://assetfeed.com/models?utm_source=ngongcm-public-api-list&utm_medium=listing) | OCR, embeddings, reranker and finance-post classifier APIs. Free accounts get 100 credits a month | `apiKey` | ✅ | Freemium |
 | [OpenAI](https://platform.openai.com/) | Text, image, and chat AI models | `apiKey` | ✅ | Paid |
 | [Replicate](https://replicate.com/) | Cloud-based ML model execution | `apiKey` | ✅ | Paid |
 | [Hugging Face Inference API](https://huggingface.co/inference-api) | Run transformers & LLMs in the cloud | `apiKey` | ✅ | Freemium |
