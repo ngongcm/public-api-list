@@ -157,6 +157,7 @@ API | Description | Auth | HTTPS | Free
 
 API | Description | Auth | HTTPS | Free
 |:---|:---|:---|:---|:---|
+| [Keenable](https://docs.keenable.ai) | Web search with ranked results and page fetch as clean Markdown, built for AI agents | `apiKey` | ✅ | Freemium |
 | [ScrapeFlow](https://rapidapi.com/sparior/api/scrapeflow) | Web scraping with HTML, text, Markdown, JavaScript rendering, and CSS extraction | `apiKey` | ✅ | Check plans |
 
 ---
