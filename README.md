@@ -78,6 +78,7 @@ API | Description | Auth | HTTPS | Free
 | [0xArchive](https://docs.0xarchive.io/) | Market data for Hyperliquid and Lighter | `apiKey` | ✅ | Freemium |
 | [Yahoo Finance](https://finance.yahoo.com/) | Global financial market data | None | ✅ | Free |
 | [FinancialData.Net](https://financialdata.net/) | Stock data, financial statements, ratios, and insider trades | `apiKey` | ✅ | Freemium |
+| [EU B2B Compliance & Factur-X](https://compliance.bltech.tech) | EU VAT/VIES Art. 138, Factur-X PDF/A-3, XRechnung, Peppol & SEPA XML compliance API | `apiKey` | ✅ | Freemium |
 
 ---
 
