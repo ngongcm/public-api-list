@@ -133,6 +133,7 @@ API | Description | Auth | HTTPS | Free
 | [Real-Time Amazon Data](https://rapidapi.com/sparior/api/real-time-amazon-data5) | Amazon product data, search, pricing, and product research | `apiKey` | ✅ | Check plans |
 | [Walmart Data](https://rapidapi.com/sparior/api/walmart-data1) | Walmart product search and marketplace data | `apiKey` | ✅ | Check plans |
 | [Real-Time eBay Data](https://rapidapi.com/sparior/api/real-time-ebay-data3) | eBay product listings, prices, and marketplace research | `apiKey` | ✅ | Check plans |
+| [Open Plant Data API](https://www.openplantdata.com/) | Licensed botanical plant photos and structured plant information for horticultural websites and catalogs | `apiKey` | ✅ | Paid |
 
 ---
 
