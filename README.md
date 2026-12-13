@@ -78,6 +78,7 @@ API | Description | Auth | HTTPS | Free
 | [0xArchive](https://docs.0xarchive.io/) | Market data for Hyperliquid and Lighter | `apiKey` | ✅ | Freemium |
 | [Yahoo Finance](https://finance.yahoo.com/) | Global financial market data | None | ✅ | Free |
 | [FinancialData.Net](https://financialdata.net/) | Stock data, financial statements, ratios, and insider trades | `apiKey` | ✅ | Freemium |
+| [TrustComponent VAT Checker API](https://docs.trustcomponent.com/api/tax-validation/) | VAT ID validation, bulk checks, and recurring registry checks | `apiKey` | ✅ | Freemium |
 
 ---
 
