@@ -119,6 +119,7 @@ API | Description | Auth | HTTPS | Free
 
 API | Description | Auth | HTTPS | Free
 |:---|:---|:---|:---|:---|
+| [BulkPublish](https://www.bulkpublish.com) | Schedule and publish posts to real accounts on 15 social networks, with analytics and a hosted MCP server | `apiKey` | ✅ | Check plans |
 | [Instagram Social](https://rapidapi.com/sparior/api/instagram-social) | Public Instagram profiles, posts, and social data | `apiKey` | ✅ | Check plans |
 | [TikTok Social](https://rapidapi.com/sparior/api/tiktok-social) | TikTok profiles, videos, comments, hashtags, and search | `apiKey` | ✅ | Check plans |
 | [Twitter Social](https://rapidapi.com/sparior/api/twitter-social) | Twitter/X profiles, posts, replies, trends, and search | `apiKey` | ✅ | Check plans |
