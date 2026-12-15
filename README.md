@@ -194,6 +194,7 @@ API | Description | Auth | HTTPS | Free
 | [looot](https://looot.ai) | One key and prepaid balance for 2,500+ data endpoints: work emails, phones, company and people enrichment, SERP, web pages | `apiKey` | ✅ | Paid |
 | [AgentSEO](https://www.agentseo.dev/docs/api-reference) | SEO/AEO API for Google SERP analysis, keyword research, rank tracking, and AI Overview monitoring | `apiKey` | ✅ | Paid with 100 one-time live credits |
 | [TempMailGrab](https://tempmailgrab.com/api-docs) | Disposable inboxes with OTP extraction for QA tests | `apiKey` | ✅ | Freemium |
+| [NoctHost Cloud Availability](https://nocthost.com/docs/api) | Public JSON data on deployable cloud resources by provider, city and machine type | No | ✅ | Free |
 
 ---
 
