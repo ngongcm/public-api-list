@@ -123,6 +123,7 @@ API | Description | Auth | HTTPS | Free
 | [TikTok Social](https://rapidapi.com/sparior/api/tiktok-social) | TikTok profiles, videos, comments, hashtags, and search | `apiKey` | ✅ | Check plans |
 | [Twitter Social](https://rapidapi.com/sparior/api/twitter-social) | Twitter/X profiles, posts, replies, trends, and search | `apiKey` | ✅ | Check plans |
 | [YouTube Data](https://rapidapi.com/sparior/api/youtube590) | YouTube video and channel data | `apiKey` | ✅ | Check plans |
+| [SeedTopic](https://seedtopic.com/api-docs?lang=en) | Self-serve Reddit marketing REST API (OpenAPI 3.1) for subreddit rule pre-checks, scheduled posting, OP replies, and 48h-30d retention tracking | `apiKey` | ✅ | Check plans |
 
 ---
 
