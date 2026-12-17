@@ -78,6 +78,7 @@ API | Description | Auth | HTTPS | Free
 | [0xArchive](https://docs.0xarchive.io/) | Market data for Hyperliquid and Lighter | `apiKey` | ✅ | Freemium |
 | [Yahoo Finance](https://finance.yahoo.com/) | Global financial market data | None | ✅ | Free |
 | [FinancialData.Net](https://financialdata.net/) | Stock data, financial statements, ratios, and insider trades | `apiKey` | ✅ | Freemium |
+| [CalculatorLib](https://calculatorlib.com/api/docs) | Run 8,000+ calculators (loans, mortgages, tax, payroll) and convert units; results include the formula with the inputs used. Optional API key raises limits | None | ✅ | Freemium |
 
 ---
 
