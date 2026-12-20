@@ -141,6 +141,8 @@ API | Description | Auth | HTTPS | Free
 API | Description | Auth | HTTPS | Free
 |:---|:---|:---|:---|:---|
 | [Booking.com API](https://rapidapi.com/sparior/api/booking-com26) | Hotel search, accommodation details, and travel data | `apiKey` | ✅ | Check plans |
+| [Ignav](https://ignav.com) | Live one-way, round-trip, multi-city, and 31-day cheapest-date flight prices, airport IATA lookup, and direct booking links | `apiKey` | ✅ | Paid with 1,000 one-time free requests |
+
 
 ---
 
