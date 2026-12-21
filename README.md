@@ -119,6 +119,7 @@ API | Description | Auth | HTTPS | Free
 
 API | Description | Auth | HTTPS | Free
 |:---|:---|:---|:---|:---|
+| [B2B Influencers](https://b2binfluencer.marketing/for-agents/) | Search LinkedIn, YouTube and X creators by topic and audience size | No | ✅ | Yes |
 | [Instagram Social](https://rapidapi.com/sparior/api/instagram-social) | Public Instagram profiles, posts, and social data | `apiKey` | ✅ | Check plans |
 | [TikTok Social](https://rapidapi.com/sparior/api/tiktok-social) | TikTok profiles, videos, comments, hashtags, and search | `apiKey` | ✅ | Check plans |
 | [Twitter Social](https://rapidapi.com/sparior/api/twitter-social) | Twitter/X profiles, posts, replies, trends, and search | `apiKey` | ✅ | Check plans |
