@@ -89,6 +89,7 @@ API | Description | Auth | HTTPS | Free
 | [Odds API](https://odds-api.net/docs) | Live and historical bookmaker odds with REST and streaming APIs | `apiKey` | ✅ | Freemium |
 | [Betfair API](https://docs.developer.betfair.com/) | Betting exchange data & automation | `apiKey` | ✅ | Paid |
 | [OddsRelay](https://oddsrelay.io/docs) | Pre-match odds from UK and Irish bookmakers, with exchange lay prices | `apiKey` | ✅ | Paid |
+| [TheRundown](https://therundown.io) | Sports data API: odds from 30+ books, scores, stats and play-by-play, free plan with no card | `apiKey` | ✅ | Freemium |
 
 ---
 
