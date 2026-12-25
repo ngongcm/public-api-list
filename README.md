@@ -16,6 +16,7 @@ A curated collection of the best free, freemium, and paid APIs for developers.
 |:---|:---|:---|:---|:---|
 | [Stocks & Options](https://steadyapi.com/pages/stock-and-options-data-api) | Access stock, ETF, and options data with real-time updates | `apiKey` | Yes | Yes |
 | [Instagram Social](https://steadyapi.com/pages/instagram-social-api) | Scrape public Instagram data, posts, and user profiles | `apiKey` | Yes | Yes |
+| [LinkedCamp](https://docs.linkedcamp.com/api-v2/overview) | LinkedIn and email outreach: campaigns, sequences, leads, inbox and analytics | `apiKey` | ✅ | Paid plans |
 | [Crypto](https://steadyapi.com/pages/crypto-api) | Cryptocurrency price, market cap, and exchange data | `apiKey` | Yes | Yes |
 | [Reddit Social](https://steadyapi.com/pages/reddit-api) | Track trending Reddit posts and sentiment | `apiKey` | Yes | Yes |
 | [Real Estate](https://steadyapi.com/pages/real-estate-api) | Access property listings, valuation, and housing data from Realtor | `apiKey` | Yes | Yes |
