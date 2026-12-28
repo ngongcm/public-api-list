@@ -168,6 +168,7 @@ API | Description | Auth | HTTPS | Free
 | [OpenWeatherMap](https://openweathermap.org/api) | Weather forecasts & current conditions | `apiKey` | ✅ | Free |
 | [Weatherbit](https://www.weatherbit.io/api) | Weather and air quality APIs | `apiKey` | ✅ | Freemium |
 | [Climacell](https://developer.tomorrow.io/) | Real-time weather insights | `apiKey` | ✅ | Paid |
+| [ROWNDTECH](https://rowndtech.com/) | Live airport temperature for 81 airports, updated every minute | `apiKey` | ✅ | Paid |
 
 ---
 
