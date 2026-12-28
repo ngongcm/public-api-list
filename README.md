@@ -150,6 +150,7 @@ API | Description | Auth | HTTPS | Free
 |:---|:---|:---|:---|:---|
 | [Real Estate API](https://rapidapi.com/sparior/api/real-estate12) | Real estate listings and property research | `apiKey` | ✅ | Check plans |
 | [AutoHub](https://rapidapi.com/sparior/api/autohub1) | Vehicle specifications, VIN decoding, valuation, recalls, and listings | `apiKey` | ✅ | Check plans |
+| [Baywick](https://www.baywick.co.uk/openapi.json) | UK sold house prices and area data by postcode district for England and Wales, paid per call with x402 | None | ✅ | Paid |
 
 ---
 
