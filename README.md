@@ -51,6 +51,7 @@ A curated collection of the best free, freemium, and paid APIs for developers.
 * [Data Extraction and Web Scraping](#%EF%B8%8F-data-extraction-and-web-scraping)
 * [Weather](#%EF%B8%8F-weather)
 * [Developer Tools](#-developer-tools)
+* [Events and Public Data](#-events-and-public-data)
 
 ---
 
@@ -194,6 +195,14 @@ API | Description | Auth | HTTPS | Free
 | [looot](https://looot.ai) | One key and prepaid balance for 2,500+ data endpoints: work emails, phones, company and people enrichment, SERP, web pages | `apiKey` | ✅ | Paid |
 | [AgentSEO](https://www.agentseo.dev/docs/api-reference) | SEO/AEO API for Google SERP analysis, keyword research, rank tracking, and AI Overview monitoring | `apiKey` | ✅ | Paid with 100 one-time live credits |
 | [TempMailGrab](https://tempmailgrab.com/api-docs) | Disposable inboxes with OTP extraction for QA tests | `apiKey` | ✅ | Freemium |
+
+---
+
+## 🎉 Events and Public Data
+
+API | Description | Auth | HTTPS | Free
+|:---|:---|:---|:---|:---|
+| [Korea Public Events](https://maldives7700-commits.github.io/openapi.json) | Daily-updated Korean public-institution giveaway events (quizzes, surveys, gifticons) with deadlines, verified answers and guides | No | ✅ | Free |
 
 ---
 
