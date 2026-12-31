@@ -180,17 +180,7 @@ API | Description | Auth | HTTPS | Free
 | [Postman Public APIs](https://www.postman.com/explore) | Shared API collections for developers | None | ✅ | Free |
 | [ReqRes](https://reqres.in/) | Mock API for testing frontend apps | None | ✅ | Free |
 | [CurlShot](https://curlshot.com/docs) | Screenshot API: turn a URL, HTML or Markdown into PNG, JPEG, WebP or PDF | `apiKey` | ✅ | Freemium |
-
----
-
-## 🧰 Developer Tools
-
-API | Description | Auth | HTTPS | Free
-|:---|:---|:---|:---|:---|
-| [DomScan](https://domscan.net/docs) | Domain, DNS, WHOIS/RDAP, TLS, email, security, valuation, and brand intelligence | `apiKey` | ✅ | Free |
-| [RapidAPI](https://rapidapi.com/) | API marketplace & hub | `apiKey` | ✅ | Free |
-| [Postman Public APIs](https://www.postman.com/explore) | Shared API collections for developers | None | ✅ | Free |
-| [ReqRes](https://reqres.in/) | Mock API for testing frontend apps | None | ✅ | Free |
+| [Jobs API](https://thejobsapi.com/docs#us-preview) | Test job board filters and pagination against 500 daily US sample postings | None | ✅ | Free |
 | [looot](https://looot.ai) | One key and prepaid balance for 2,500+ data endpoints: work emails, phones, company and people enrichment, SERP, web pages | `apiKey` | ✅ | Paid |
 | [AgentSEO](https://www.agentseo.dev/docs/api-reference) | SEO/AEO API for Google SERP analysis, keyword research, rank tracking, and AI Overview monitoring | `apiKey` | ✅ | Paid with 100 one-time live credits |
 | [TempMailGrab](https://tempmailgrab.com/api-docs) | Disposable inboxes with OTP extraction for QA tests | `apiKey` | ✅ | Freemium |
