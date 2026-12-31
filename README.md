@@ -141,6 +141,7 @@ API | Description | Auth | HTTPS | Free
 API | Description | Auth | HTTPS | Free
 |:---|:---|:---|:---|:---|
 | [Booking.com API](https://rapidapi.com/sparior/api/booking-com26) | Hotel search, accommodation details, and travel data | `apiKey` | ✅ | Check plans |
+| [NuboTrip Travel Dossier API](https://nubotrip.com/api/public/travel-dossier.json) | Free CC-BY-4.0 11-passport x 14-country bilateral visa rules, official arrival cards, roaming vs 5G eSIM benchmarks & EU261 compensation JSON API (CORS-enabled; Remote MCP: https://nubotrip.com/mcp) | No | ✅ | Free |
 
 ---
 
