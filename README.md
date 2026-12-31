@@ -78,6 +78,7 @@ API | Description | Auth | HTTPS | Free
 | [0xArchive](https://docs.0xarchive.io/) | Market data for Hyperliquid and Lighter | `apiKey` | ✅ | Freemium |
 | [Yahoo Finance](https://finance.yahoo.com/) | Global financial market data | None | ✅ | Free |
 | [FinancialData.Net](https://financialdata.net/) | Stock data, financial statements, ratios, and insider trades | `apiKey` | ✅ | Freemium |
+| [AI K-Stock Data](https://aikstockdata.com) | Korean stock data (KOSPI/KOSDAQ/KONEX): T+1 closing prices, DART disclosures with receipt time, earnings — JSON/CSV and a remote MCP server (non-commercial use) | None | ✅ | Free |
 
 ---
 
